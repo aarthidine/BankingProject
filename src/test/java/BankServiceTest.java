@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
         BankService bankService = new BankService();
         @Test
-        void testMultiply() {
+        void testdiv() {
 
             int   result = bankService.div(10,2 );
 
