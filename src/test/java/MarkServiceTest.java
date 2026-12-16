@@ -15,7 +15,7 @@ class MarkServiceTest{
     MarkService  service ;
     @Test
     void studentPass() {
-        when(repo.getmark(anyInt())).thenThrow(new RuntimeException("db down "));
+        when(repo.getmark(2)).thenThrow(new RuntimeException("db down "));
         assertThrows( Exception.class,()->service.pass(2));
         verify(repo).getmark(2);
     }
