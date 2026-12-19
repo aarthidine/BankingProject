@@ -5,4 +5,3 @@ public class Basiccoffee implements Coffee  {
     public int cost(){
          return 50;
     }
-}
